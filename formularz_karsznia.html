@@ -1,0 +1,68 @@
+<!DOCTYPE html> 
+  <html lang="pl-PL"> 
+<html> 
+     <head> 
+             <meta charset="utf-8"> 
+             <title> ZADANIE FORMULARZ      </title> 
+     </head> 
+ <body> 
+<center><h1>Ankieta Opowiedz o sobie</h1></center> 
+<form enctype="text/plain" action="mailto:mkryniew@wp.pl" subject="formularz_dane" method="Post"> 
+  <TABLE> 
+ <TR height="100"> 
+                          <TD width="500">  
+                               <b>Imię</b> &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp  &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input name="imie" size="22">  
+                               <br><br>
+                             <b>Nazwisko </b> &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <input name="nazwisko" size="22">  
+                               <br><br>
+				<b>Jakie jest twoje ulubione zwierzę?
+					<select>
+					<option value="Pies">Pies</option>
+					<option value="Kot">Kot</option>
+					<option value="Kon">Koń</option>
+					<option value="Zolw">Zolw</option>
+					<option value="Inne">Inne</option>
+					</select> <br><br>
+				<b>Najczesciej uzywane urzadzenie elektryczne.</b> <br>
+					 <input type="checkbox" name="elek" value="Tel"> Telefon
+					 <input type="checkbox" name="elek" value="PC"> PC <br>
+					 <input type="checkbox" name="elek" value="Tab"> Tablet
+					 <input type="checkbox" name="elek" value="Inny"> Inne <br><br>
+				<b>Jaka muzyke lubisz? <br>
+					 <input type="radio" name="muza" value="RAP"> RAP <br>
+					 <input type="radio" name="muza" value="POP"> POP <br>
+					 <input type="radio" name="muza" value="ROCK"> ROCK <br>
+					 <input type="radio" name="muza" value="In"> Inna <br>
+					
+                         </TD> 
+			<TD width="300"> <center> <br> <br> <br>
+				<button onclick="reset" style="height:80px;width:300px"> Resetuj
+			</TD>
+			<TD width="300"> <center> <br> <br> <br>
+				<button onclick="wyslij" style="height:80px;width:300px"> Wyslij
+			</TD>
+			</center>
+			<TD align="right" width="500">
+				<b>W jakim województwie mieszkasz </b> <br>
+					<input name="woj" size="25" maxlength="100"> <br> <br>
+				<b> W jakim miescie mieszkasz </b> <br>
+					<input name="mieszka" size="25" maxlength="100"> <br> <br>
+				<b>Jakie jedzenie lubisz </b> <br>
+					 <input type="radio" name="jedzenie" value="Pizza"> Pizza <br>
+					 <input type="radio" name="jedzenie" value="kura"> Kurczak <br>
+					 <input type="radio" name="jedzenie" value="fryty"> Frytki <br>
+					 <input type="radio" name="jedzenie" value="Burgier"> Burger <br>
+					 <input type="radio" name="jedzenie" value="Inne1"> Inne <br> <br>
+				<b>Jak oceniasz ankiete </b> <br>
+					 <input type="radio" name="ocenka" value="5"> 5/5 <br>
+					 <input type="radio" name="ocenka" value="4"> 4/5 <br>
+					 <input type="radio" name="ocenka" value="3"> 3/5 <br>
+					 <input type="radio" name="ocenka" value="2"> 2/5 <br>
+					 <input type="radio" name="ocenka" value="1"> 1/5 <br>
+  		        </TD>
+    </TR> 
+  </TABLE>
+</form> 
+		<A href ="index.html">Wróć <br>
+ </body> 
+</html> 
